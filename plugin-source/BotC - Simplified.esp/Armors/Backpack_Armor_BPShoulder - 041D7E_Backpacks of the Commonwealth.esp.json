@@ -13,13 +13,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "avWeightBonus",
-            "Object": "00E33D:Backpacks of the Commonwealth.esp"
+            "Name": "avTotalCarryWeight",
+            "Object": "00DB9C:Backpacks of the Commonwealth.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "avTotalCarryWeight",
-            "Object": "00DB9C:Backpacks of the Commonwealth.esp"
+            "Name": "avWeightBonus",
+            "Object": "00E33D:Backpacks of the Commonwealth.esp"
           }
         ]
       },
@@ -28,13 +28,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "avWater",
-            "Object": "002EE3:Backpacks of the Commonwealth.esp"
+            "Name": "avFirstAid",
+            "Object": "007C34:Backpacks of the Commonwealth.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "avFirstAid",
-            "Object": "007C34:Backpacks of the Commonwealth.esp"
+            "Name": "avWater",
+            "Object": "002EE3:Backpacks of the Commonwealth.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",

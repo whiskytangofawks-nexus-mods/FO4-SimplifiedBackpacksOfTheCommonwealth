@@ -54,7 +54,6 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x565041",
       "ComparisonValue": 1.0,
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
@@ -65,7 +64,6 @@
     },
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x565041",
       "ComparisonValue": 1.0,
       "Data": {
         "MutagenObjectType": "FunctionConditionData",

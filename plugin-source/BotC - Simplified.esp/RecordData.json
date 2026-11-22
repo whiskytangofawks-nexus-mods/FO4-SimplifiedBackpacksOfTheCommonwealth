@@ -1,0 +1,20 @@
+{
+  "ModKey": "BotC - Simplified.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Backpacks of the Commonwealth.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}
