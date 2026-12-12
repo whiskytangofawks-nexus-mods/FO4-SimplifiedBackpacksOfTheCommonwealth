@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Simplified\ -\ Backpacks\ of\ the\ Commonwealth.manifest.json
+!/.github/
+!/.github/**
