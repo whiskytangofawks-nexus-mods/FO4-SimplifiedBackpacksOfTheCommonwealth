@@ -85,7 +85,7 @@ jobs:
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
           display_name: ${{ env.name }}
-          description: "Simplified Backpacks of the Commonwealth, with an installer for its patches. The requirements list the mods of every patch: each patch needs only its own, and the installer offers a patch only when its mods are active."
+          description: ${{ env.description }}
           primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
