@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Simplified - Backpacks of the Commonwealth</moduleName>
+	<requiredInstallFiles>
+		<file source="BotC - Simplified.esp" destination="BotC - Simplified.esp"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Grease Rat Garbs">
+							<description>Simplified backpacks for Grease Rat Garbs. Needs GreaseRatGarbs.esp, Backpacks of the Commonwealth.esp.</description>
+							<files>
+								<file source="SBOTC - GreaseratBackpacks.esp" destination="SBOTC - GreaseratBackpacks.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="GreaseRatGarbs.esp" state="Active"/>
+												<fileDependency file="Backpacks of the Commonwealth.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lucy's Vault-Tec Backpack">
+							<description>Simplified backpacks for Lucy's Vault-Tec Backpack. Needs Backpacks of the Commonwealth.esp, QwibLucyBag.esp.</description>
+							<files>
+								<file source="SBOTC - QwibLucyBag.esp" destination="SBOTC - QwibLucyBag.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Backpacks of the Commonwealth.esp" state="Active"/>
+												<fileDependency file="QwibLucyBag.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
