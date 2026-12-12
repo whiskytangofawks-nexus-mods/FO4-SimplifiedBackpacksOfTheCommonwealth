@@ -1,3 +1,6 @@
 {"version":1,"steps":[
-{"compile":["BotC - Simplified.esp","SBOTC - QwibLucyBag.esp","SBOTC - GreaseratBackpacks.esp"]}
+{"compile":["BotC - Simplified.esp","SBOTC - QwibLucyBag.esp","SBOTC - GreaseratBackpacks.esp"]},
+{"copy":["fomod"]},
+{"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
+{"fomod":true}
 ]}
